@@ -1,0 +1,9 @@
+{
+  "name": "pz58-pulse-analytics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ПЗ 58: Визуализация данных SVG",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "month": "Янв",
+      "visits": 120,
+      "applications": 23
+    },
+    {
+      "month": "Фев",
+      "visits": 145,
+      "applications": 27
+    },
+    {
+      "month": "Мар",
+      "visits": 132,
+      "applications": 31
+    },
+    {
+      "month": "Апр",
+      "visits": 179,
+      "applications": 35
+    },
+    {
+      "month": "Май",
+      "visits": 210,
+      "applications": 39
+    },
+    {
+      "month": "Июн",
+      "visits": 195,
+      "applications": 37
+    },
+    {
+      "month": "Июл",
+      "visits": 240,
+      "applications": 45
+    },
+    {
+      "month": "Авг",
+      "visits": 268,
+      "applications": 51
+    }
+  ]
+}
